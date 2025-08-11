@@ -1,0 +1,2 @@
+Neste exercício realizo o tratamento da categoria balanço dentro do DataFrame onde optei por pela substituição dos outliers, desta forma finalizando o tratamento com a normalização do gráfico Box-Plot.
+Após isto são realizadas análises por meio dos gráficos explorados para retirar insigths que relacione outras categorias com a de Churn, desta forma realizando uma análise bivariada que é suposta no exercício.
